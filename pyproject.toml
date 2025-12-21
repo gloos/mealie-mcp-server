@@ -11,6 +11,9 @@ dependencies = [
     "python-dotenv>=1.1.0",
 ]
 
+[project.scripts]
+mealie-mcp = "server:main"
+
 [tool.black]
 line-length = 88
 target-version = ["py312"]
